@@ -1,6 +1,9 @@
 # Rust build output. Cargo.lock is intentionally tracked for reproducibility.
 /target/
-**/*.rs.bk
+/**/*.rs.bk
+
+# Local portable builds and distribution archives.
+/dist/
 
 # Repository-local SDKs and tool caches. Bootstrap scripts are tracked instead.
 /.tooling/
